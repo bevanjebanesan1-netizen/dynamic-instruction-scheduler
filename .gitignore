@@ -1,0 +1,15 @@
+# Build artifacts
+sim
+*.o
+
+# Trace files (large)
+*.txt
+*.trace
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*~
